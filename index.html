@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>Digital Clock & Stopwatch</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- DIGITAL CLOCK -->
+
+   <div class="card">
+
+  <h1>Digital Clock</h1>
+
+  <!-- ANALOG CLOCK -->
+
+  <div class="analog-clock">
+
+    <div class="hand hour" id="hour-hand"></div>
+
+    <div class="hand minute" id="minute-hand"></div>
+
+    <div class="hand second" id="second-hand"></div>
+
+    <div class="center-dot"></div>
+
+  </div>
+
+  <!-- DIGITAL TIME -->
+
+  <div class="clock" id="clock">
+    00:00:00
+  </div>
+
+  <div class="date" id="date">
+    Monday, January 1
+  </div>
+
+</div>
+
+
+    <!-- WORLD CLOCK -->
+
+    <div class="card">
+
+      <h1>World Clock</h1>
+
+      <div class="world-time">
+        <h3>Hyderabad</h3>
+        <p id="india"></p>
+      </div>
+
+      <div class="world-time">
+        <h3>New York</h3>
+        <p id="newyork"></p>
+      </div>
+
+      <div class="world-time">
+        <h3>London</h3>
+        <p id="london"></p>
+      </div>
+
+      <div class="world-time">
+        <h3>Tokyo</h3>
+        <p id="tokyo"></p>
+      </div>
+
+    </div>
+
+
+    <!-- STOPWATCH -->
+
+    <div class="card">
+
+      <h1>Stopwatch</h1>
+
+      <div class="stopwatch" id="stopwatch">
+        00:00:00
+      </div>
+
+      <div class="buttons">
+
+        <button onclick="startStopwatch()">
+          Start
+        </button>
+
+        <button onclick="pauseStopwatch()">
+          Pause
+        </button>
+
+        <button onclick="resetStopwatch()">
+          Reset
+        </button>
+
+        <button onclick="addLap()">
+          Lap
+        </button>
+
+      </div>
+
+      <!-- LAPS -->
+
+      <ul id="laps"></ul>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
